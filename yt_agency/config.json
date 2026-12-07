@@ -1,0 +1,13 @@
+{
+  "search_keywords": ["YouTube 編集", "YouTube 動画編集 継続", "ゆっくり解説 編集"],
+  "min_price_per_video": 5000,
+  "must_have_any": ["YouTube", "ユーチューブ"],
+  "boost_words": ["継続", "長期", "月4本", "月10本", "単価アップ", "報酬アップ"],
+  "avoid_words": ["1本300円", "ショート", "初心者歓迎 未経験 無償", "無料", "報酬なし"],
+  "profile": {
+    "name": "（あなたの名前）",
+    "tools": "Premiere Pro / CapCut / DaVinci Resolve",
+    "turnaround": "1本あたり2〜3営業日",
+    "contact": "Discord / Chatwork 対応可"
+  }
+}
